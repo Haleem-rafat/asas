@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ES2020"],
+    "module": "ESNext",
+    "allowJs": true /* to be set to false after full migration*/,
+    "skipLibCheck": true,
+    "esModuleInterop": false,
+    "allowSyntheticDefaultImports": true,
+
+    /* Bundler mode */
+    "moduleResolution": "Node",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": false,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "types/*": ["src/app/types/*"],
+      "pages/*": ["src/pages/*"],
+      "components/*": ["src/components/*"],
+      "lib/*": ["src/lib/*"],
+
+      "@/*": ["src/*", "build/*", ""]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "build", "dist"],
+  "references": [{"path": "./tsconfig.node.json"}]
+}

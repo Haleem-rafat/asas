@@ -1,0 +1,9 @@
+@tailwind base;
+
+a {
+  @apply text-primary
+}
+
+a:hover, a:active {
+  @apply text-primary-dark
+}

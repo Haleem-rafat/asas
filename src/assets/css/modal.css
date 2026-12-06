@@ -1,0 +1,5 @@
+@tailwind base;
+
+.modal > .header {
+  @apply border-0 pb-0 !important;
+}

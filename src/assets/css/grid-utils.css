@@ -1,0 +1,22 @@
+.centered-grid-container {
+  display: grid;
+  margin-left: -30px;
+  justify-content: center;
+  /* grid-auto-flow: row; */
+}
+
+.small-cards-grid {
+  grid-template-columns: repeat(auto-fill, 150px);
+  grid-auto-rows: minmax(150px, auto);
+
+  grid-row-gap: 15px;
+  grid-column-gap: 50px;
+}
+
+.medium-cards-grid {
+  grid-template-columns: repeat(auto-fill, 330px);
+  grid-auto-rows: minmax(150px, auto);
+
+  grid-row-gap: 15px;
+  grid-column-gap: 15px;
+}

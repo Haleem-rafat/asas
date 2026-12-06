@@ -1,0 +1,7 @@
+.ui.segment:not(.active, .tab) {
+  background: transparent;
+}
+
+.ui.loading.segment:not(.active, .tab):before {
+  background: transparent;
+}

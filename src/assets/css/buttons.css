@@ -1,0 +1,18 @@
+@tailwind base;
+
+button.ui.button,
+button.ui.basic.button {
+  @apply rounded-full;
+}
+
+button.ui.button.primary {
+  @apply bg-primary hover:bg-primary-dark focus:bg-primary active:bg-primary shadow-md;
+}
+
+button.ui.basic.primary.button,
+button.ui.basic.primary.active.button,
+button.ui.basic.primary.buttons.active.button,
+button.ui.basic.primary.button:hover,
+button.ui.basic.primary.buttons.button:hover {
+  @apply ring-1 ring-primary text-primary !important;
+}

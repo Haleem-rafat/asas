@@ -1,0 +1,23 @@
+.react-datepicker-wrapper {
+  @apply w-full !important;
+}
+
+.react-datepicker__input-container {
+  @apply w-full !important;
+}
+
+.react-datepicker__time-list {
+  @apply p-0 !important;
+}
+
+.react-datepicker__time-list-item {
+  @apply px-0 py-1 w-full !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__day--in-selecting-range,
+.react-datepicker__day--in-range,
+.react-datepicker__close-icon::after {
+  @apply bg-primary !important;
+}

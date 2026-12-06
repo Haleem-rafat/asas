@@ -1,0 +1,13 @@
+@tailwind base;
+
+.ui.table:last-child {
+  @apply rounded-lg;
+}
+
+.ui.table thead tr:first-child > th:first-child {
+  @apply rounded-tl-lg;
+}
+
+.ui.table thead tr:last-child > th:last-child {
+  @apply rounded-tr-lg;
+}

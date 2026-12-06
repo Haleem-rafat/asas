@@ -1,0 +1,22 @@
+@tailwind base;
+
+.ui.upward.dropdown > .menu {
+  border-radius: 0.28571429rem !important;
+}
+
+.ui.multiple.dropdown > .label {
+  @apply bg-white rounded-full;
+}
+
+.ui.selection.dropdown {
+  @apply rounded-lg;
+}
+
+.ui.selection.dropdown:focus,
+.ui.selection.dropdown:hover,
+.ui.selection.active.dropdown,
+.ui.selection.active.dropdown:hover,
+.ui.selection.active.dropdown .menu,
+.ui.selection.active.dropdown:hover .menu {
+  @apply border-primary;
+}
